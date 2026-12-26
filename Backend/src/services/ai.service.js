@@ -10,7 +10,7 @@ exports.reviewCode = async (code) => {
       "https://api.groq.com/openai/v1/chat/completions",
       {
         // ✅ SAFE MODEL (MOST COMPATIBLE)
-        model: "llama-3.1-8b-instant",
+        model: "openai/gpt-oss-20b",
 
         messages: [
           {
