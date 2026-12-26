@@ -1,21 +1,3 @@
-// const aiService = require("../services/ai.service");
-
-// module.exports.getReview = async (req, res) => {
-//   const code = req.body.prompt;
-
-//   if (!code || code.trim() === "") {
-//     return res.status(400).send("❌ Enter valid code.");
-//   }
-
-//   try {
-//     const response = await aiService(code);
-//     res.send(response);
-//   } catch (err) {
-//     console.error(err);
-//     res.status(500).send("❌ Server error.");
-//   }
-// };
-
 
 const aiService = require("../services/ai.service");
 
